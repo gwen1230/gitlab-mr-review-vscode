@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/gwen1230/gitlab-mr-review-vscode/compare/v1.1.0...v1.1.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **navigation:** fichier et fil suivants depuis la saisie d'un commentaire ([#19](https://github.com/gwen1230/gitlab-mr-review-vscode/issues/19)) ([e775d01](https://github.com/gwen1230/gitlab-mr-review-vscode/commit/e775d01bb0e8fafd9ecaa3eeece4d23768e64c04))
+
 ## [1.1.0](https://github.com/gwen1230/gitlab-mr-review-vscode/compare/v1.0.1...v1.1.0) (2026-11-24)
 
 
